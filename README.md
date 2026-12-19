@@ -1,4 +1,4 @@
-# Structure RAG
+# Hybrid RAG
 
 Ask an English question about a PDF (searchable or scanned) or Markdown file. The project finds the document's sections, indexes them in Qdrant, retrieves by meaning and keywords, reranks the fused results, and answers with a quoted passage, its heading path, and its PDF page. The supplied 11-page QCNN paper is included, so you can run the same example and tests without downloading a different document.
 
