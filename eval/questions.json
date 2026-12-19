@@ -1,0 +1,292 @@
+[
+  {
+    "id": "q01",
+    "question": "What are the two main phases in the proposed image classification workflow?",
+    "sections": [
+      "Abstract",
+      "1.",
+      "3."
+    ],
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "gold": "Pre-processing and QCNN-based classification.",
+    "match": [
+      "pre[-‐ ]?processing",
+      "(?:classification.{0,55}(?:qcnn|quantum convolutional neural network)|qcnn.{0,30}classification)"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "To what width and height are the input images resized?",
+    "sections": [
+      "3.1."
+    ],
+    "pages": [
+      4
+    ],
+    "gold": "28 × 28 pixels.",
+    "match": [
+      "28\\s*[x×]\\s*28"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "What value range does pre-processing aim to put pixel features into?",
+    "sections": [
+      "3.1."
+    ],
+    "pages": [
+      4
+    ],
+    "gold": "Between 0 and 1.",
+    "match": [
+      "between 0 and 1"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What two components make up the classification architecture after pre-processing?",
+    "sections": [
+      "3.2."
+    ],
+    "pages": [
+      4
+    ],
+    "gold": "Quantum and classical components.",
+    "match": [
+      "quantum and classical components"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "What are the three stages in the quantum part?",
+    "sections": [
+      "3.2.1."
+    ],
+    "pages": [
+      4
+    ],
+    "gold": "Quantum encoding, convolution, and measurement.",
+    "match": [
+      "encoding.{0,15}convolution.{0,12}and measurement"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How many qubits did the authors use for encoding?",
+    "sections": [
+      "3.2.1."
+    ],
+    "pages": [
+      4
+    ],
+    "gold": "Nine qubits.",
+    "match": [
+      "(?:nine|9) qubits"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "What is the chosen method for embedding classical data into gate rotation angles called?",
+    "sections": [
+      "3.2.1."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "AngleEmbedding.",
+    "match": [
+      "angleembedding"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Which operator measures each qubit on the computational basis?",
+    "sections": [
+      "3.2.1."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "Pauli-Z.",
+    "match": [
+      "pauli[-‐ ]z"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What output of quantum measurement is fed as features into traditional CNN layers?",
+    "sections": [
+      "3.2.1."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "Expectation values.",
+    "match": [
+      "expectation values"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "Which operation comes before convolution in the classical blocks?",
+    "sections": [
+      "3.2.2."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "Max-pooling.",
+    "match": [
+      "max[-‐ ]pooling.{0,45}(?:first|followed by).{0,30}convolution"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What do the classical convolutional blocks use to reduce overfitting?",
+    "sections": [
+      "3.2.2."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "Dropout layers.",
+    "match": [
+      "dropout"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What is the activation function in the final dense layer that gives class probabilities?",
+    "sections": [
+      "3.2.2."
+    ],
+    "pages": [
+      5
+    ],
+    "gold": "SoftMax.",
+    "match": [
+      "softmax"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How many training and testing samples were used because of quantum hardware constraints?",
+    "sections": [
+      "4."
+    ],
+    "pages": [
+      6
+    ],
+    "gold": "200 training and 50 testing samples.",
+    "match": [
+      "200 training samples",
+      "50 testing samples"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "What notebook platform and quantum library were used across the experiments?",
+    "sections": [
+      "4."
+    ],
+    "pages": [
+      6
+    ],
+    "gold": "CoLab and the Pennylane Quantum Library.",
+    "match": [
+      "colab",
+      "pennylane"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "Which quantum kernel dimensions were chosen for subsequent experiments after the size comparison?",
+    "sections": [
+      "4."
+    ],
+    "pages": [
+      6
+    ],
+    "gold": "20 × 20.",
+    "match": [
+      "20\\s*[x×]\\s*20",
+      "(?:most efficient|subsequent|continue)"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "In the Brain MRI comparison, what accuracies does the narrative report with and without the quantum convolution layer?",
+    "sections": [
+      "4."
+    ],
+    "pages": [
+      7
+    ],
+    "gold": "With: 98.65%; without: 92.68%.",
+    "match": [
+      "98\\.65%",
+      "92\\.68%"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "Which retrained architecture beat earlier works on CIFAR-10 in the related work?",
+    "sections": [
+      "2."
+    ],
+    "pages": [
+      2,
+      3
+    ],
+    "gold": "Inception-v3.",
+    "match": [
+      "inception[-‐ ]v3"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What limits the input image size and number of layers when scaling the proposed QCNN?",
+    "sections": [
+      "5."
+    ],
+    "pages": [
+      9
+    ],
+    "gold": "Limited quantum hardware capacity.",
+    "match": [
+      "(?:restricted capacity of quantum hardware|quantum hardware.{0,35}limits)"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What did the authors suggest using in future implementations of the proposed QCNN?",
+    "sections": [
+      "5."
+    ],
+    "pages": [
+      9
+    ],
+    "gold": "Simple quantum circuits.",
+    "match": [
+      "simple quantum circuits"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "Which organisation's quantum research department sponsored the project?",
+    "sections": [
+      "6."
+    ],
+    "pages": [
+      10
+    ],
+    "gold": "Artivay.INC's Quantum R&D department.",
+    "match": [
+      "artivay\\.?inc"
+    ]
+  }
+]

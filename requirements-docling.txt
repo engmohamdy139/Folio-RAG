@@ -1,0 +1,2 @@
+# Optional Docling parser (large: pulls PyTorch). Install only if you choose the Docling parser.
+docling>=2.0

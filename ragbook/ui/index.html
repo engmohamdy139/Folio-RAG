@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-theme="instrument">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Structure RAG</title>
+<style>
+:root{--bg:#070b14;--panel:#0b111d;--ink:#e4e9f2;--dim:#8b96aa;--line:#233047;--accent:#ffb000;--grid:rgba(120,150,200,.07);--danger:#ff7a6b;
+ --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif}
+[data-theme=blueprint]{--bg:#0b3a82;--panel:#0d4294;--ink:#eaf2ff;--dim:#a9c4ee;--line:#6f9bdc;--accent:#ffe27a;--grid:rgba(255,255,255,.12);--danger:#ffb3a8}
+[data-theme=paper]{--bg:#f3efe6;--panel:#faf7f0;--ink:#16181d;--dim:#5c6270;--line:#bdb6a4;--accent:#b4570a;--grid:rgba(60,50,30,.07);--danger:#a1261a;
+ --sans:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);
+ background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 28px 60px}
+.lab{font:11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:300 34px/1 var(--sans);margin:8px 0 0;letter-spacing:-.01em}h1 b{color:var(--accent);font-weight:400}
+.themes{display:flex;gap:0;border:1px solid var(--line)}
+.themes button{background:none;color:var(--dim);border:0;border-right:1px solid var(--line);padding:9px 12px;font:11px var(--mono);letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+.themes button:last-child{border:0}.themes button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+main{display:grid;grid-template-columns:340px 1fr;gap:0;margin-top:0}
+aside{border-right:1px solid var(--line);padding:22px 24px 22px 0}
+section.col{padding:22px 0 0 32px}
+.blk{border-top:1px solid var(--line);padding:16px 0}.blk:first-child{border-top:0}
+.opt{display:block;margin:10px 0 2px;cursor:pointer}.opt.off{color:var(--dim);cursor:not-allowed}
+.hint{display:block;margin:2px 0 8px 26px;font:12px var(--mono);color:var(--accent);word-break:break-all;user-select:all}
+input[type=radio],input[type=checkbox]{accent-color:var(--accent);margin-right:8px}
+input[type=text],select,input[type=file]{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:10px 12px;font:15px var(--sans);width:100%}
+button.go{background:var(--accent);color:var(--bg);border:0;padding:11px 18px;font:12px var(--mono);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-top:10px}
+button.go:disabled{opacity:.35;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ask{display:flex;gap:0}.ask input{flex:1;font-size:19px;padding:14px 16px}.ask button{margin:0}
+.read{display:grid;grid-template-columns:auto 1fr;gap:8px 36px;margin-top:30px;align-items:end}
+.num{font:200 96px/.9 var(--sans);letter-spacing:-.03em;color:var(--accent)}
+.path{font:300 26px/1.25 var(--sans)}.path i{color:var(--dim);font-style:normal;padding:0 .35em}
+.quote{border-left:2px solid var(--accent);margin:26px 0 0;padding:6px 0 6px 20px;font-size:19px;line-height:1.5}
+.cands{width:100%;border-collapse:collapse;margin-top:10px;font:13px var(--mono)}
+.cands td,.cands th{border-top:1px solid var(--line);padding:8px 6px;text-align:left;font-weight:400}
+.cands th{color:var(--dim);letter-spacing:.18em;font-size:10px;text-transform:uppercase}
+.bar{height:3px;background:var(--accent);display:block}
+.err{color:var(--danger)}.st{font:12px var(--mono);color:var(--dim)}
+.health div{font:12px var(--mono);padding:3px 0;color:var(--dim)}.ok{color:var(--accent)}
+.sr{position:absolute;left:-9999px}
+@media(max-width:860px){main{grid-template-columns:1fr}aside{border-right:0;padding-right:0}section.col{padding-left:0}}
+</style></head>
+<body><div class="wrap">
+<header><div><div class="lab">Local / CPU only / no network at query time</div><h1>Structure <b>RAG</b></h1></div>
+<div class="themes" role="group" aria-label="Theme">
+<button data-t="instrument" aria-pressed="true">Instrument</button><button data-t="blueprint" aria-pressed="false">Blueprint</button><button data-t="paper" aria-pressed="false">Paper</button></div></header>
+<main>
+<aside>
+<div class="blk"><div class="lab">01 Document</div>
+<label class="opt"><input type="radio" name="src" value="bundled" checked>Bundled paper (11 pages)</label>
+<label class="opt"><input type="radio" name="src" value="upload">Upload a PDF</label>
+<label class="sr" for="file">PDF file</label><input type="file" id="file" accept="application/pdf">
+<div class="st">Scanned pages are read by OCR, about 3 s per page.</div></div>
+<div class="blk"><div class="lab">02 Parser</div><div id="parsers"></div></div>
+<div class="blk"><div class="lab">03 Index</div><button class="go" id="build">Build index</button>
+<div class="st" id="idxstatus" role="status"></div>
+<label class="lab sr" for="indexes">Existing indexes</label><select id="indexes" style="margin-top:12px"></select></div>
+<div class="blk"><div class="lab">04 Reranker</div>
+<label class="opt"><input type="checkbox" id="rerank" checked>Rerank fused sections</label></div>
+<div class="blk"><div class="lab">System</div><div class="health" id="health"></div></div>
+</aside>
+<section class="col">
+<div class="lab">05 Question</div>
+<div class="ask" style="margin-top:10px"><label class="sr" for="question">Question</label>
+<input type="text" id="question" placeholder="Ask about the document" autocomplete="off"><button class="go" id="ask">Ask</button></div>
+<div id="askhint"></div>
+<div id="out" aria-live="polite"></div>
+</section></main></div>
+<script>
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function theme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t);
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>theme(b.dataset.t));
+theme(new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme')||'instrument');
+async function api(p,o){const r=await fetch(p,o),j=await r.json().catch(()=>({error:'Unreadable response'}));if(!r.ok)throw j;return j}
+const err=e=>`<p class="err">${esc(e.error||e)}</p>`+(e.fix?`<span class="hint" style="margin-left:0">${esc(e.fix)}</span>`:'');
+async function load(){
+ const [o,h,ix]=await Promise.all([api('/options'),api('/health'),api('/indexes')]);
+ $('parsers').innerHTML=o.parsers.map((p,i)=>`<label class="opt ${p.available?'':'off'}"><input type="radio" name="parser" value="${p.id}" ${i==0?'checked':''} ${p.available?'':'disabled'}>${esc(p.label.split(' (')[0])}</label>`+
+  (p.available?(p.notes?`<span class="st" style="margin-left:26px">${esc(p.notes)}</span>`:''):`<span class="hint">${esc(p.install_hint)}</span>`)).join('');
+ $('rerank').disabled=!o.rerank.available;$('ask').disabled=!o.ask.available;
+ $('askhint').innerHTML=o.ask.available?'':`<span class="hint" style="margin-left:0">${esc(o.ask.install_hint||'python -m ragbook fetch-models')}</span>`;
+ $('health').innerHTML=Object.entries(h.checks).map(([k,v])=>`<div><span class="${v.ok?'ok':''}">${v.ok?'OK':'--'}</span> ${k}${v.ok?'':`<span class="hint" style="margin-left:0">${esc(v.fix)}</span>`}</div>`).join('');
+ $('indexes').innerHTML=ix.map(i=>`<option value="${esc(i.name)}">${esc(i.name)} / ${i.sections} sections${i.ocr_pages.length?' / OCR':''}</option>`).join('')||'<option value="">no index yet</option>'}
+$('build').onclick=async()=>{const fd=new FormData(),src=document.querySelector('[name=src]:checked').value,
+ parser=(document.querySelector('[name=parser]:checked')||{}).value||'default';
+ if(src=='upload'){const f=$('file').files[0];if(!f){$('idxstatus').innerHTML=err({error:'Choose a PDF first.'});return}
+  fd.append('file',f);fd.append('name',f.name.replace(/\.pdf$/i,'').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,40)+'-'+parser)}
+ else{fd.append('bundled','true');fd.append('name','bundled-'+parser)}
+ fd.append('parser',parser);fd.append('replace','true');$('build').disabled=true;$('idxstatus').textContent='Indexing...';
+ try{const i=await api('/index',{method:'POST',body:fd});await load();$('indexes').value=i.name;
+  $('idxstatus').textContent=`${i.sections} sections in ${i.seconds}s`+(i.ocr_pages.length?`, OCR on ${i.ocr_pages.length} pages`:'')}catch(e){$('idxstatus').innerHTML=err(e)}
+ $('build').disabled=false};
+async function ask(){const q=$('question').value.trim(),index=$('indexes').value;
+ if(!q||!index){$('out').innerHTML=err({error:index?'Type a question.':'Build or pick an index first.'});return}
+ $('ask').disabled=true;$('out').innerHTML='<p class="st">RETRIEVING / RERANKING / SELECTING...</p>';
+ try{const r=await api('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q,index,rerank:$('rerank').checked})});
+  const c=r.citations[0];let h='';
+  if(c){h+=`<div class="read"><div><div class="lab">Page</div><div class="num">${c.quote_page}</div></div>
+   <div><div class="lab">Section path${c.ocr_pages.includes(c.quote_page)?' / read by OCR':''}</div><div class="path">${c.breadcrumb.map(esc).join('<i>/</i>')}</div></div></div>
+   <blockquote class="quote">${esc(c.quote)}</blockquote>`}
+  else h+=`<p class="path">${esc(r.answer)}</p>`;
+  const top=r.candidates.slice(0,6);
+  h+=`<div class="lab" style="margin-top:34px">Ranked candidates / ${r.timings.total_ms} ms total / ${r.timings.rerank_ms} ms rerank</div>
+  <table class="cands"><tr><th>#</th><th>Section</th><th>Pages</th></tr>${top.map((x,i)=>`<tr><td>${String(i+1).padStart(2,'0')}</td><td>${esc(x.breadcrumb.join(' / '))}<span class="bar" style="width:${100-i*14}%"></span></td><td>${x.pages.join(', ')}</td></tr>`).join('')}</table>`;
+  $('out').innerHTML=h}catch(e){$('out').innerHTML=err(e)}$('ask').disabled=false}
+$('ask').onclick=ask;$('question').onkeydown=e=>{if(e.key=='Enter')ask()};
+load().catch(e=>$('health').innerHTML=err(e));
+</script></body></html>

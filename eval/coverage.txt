@@ -1,0 +1,27 @@
+Name                            Stmts   Miss  Cover
+---------------------------------------------------
+ragbook/__init__.py                 0      0   100%
+ragbook/__main__.py                 3      3     0%
+ragbook/api/__init__.py             0      0   100%
+ragbook/api/app.py                115     11    90%
+ragbook/api/schemas.py             34      0   100%
+ragbook/chunking.py                55      2    96%
+ragbook/cli.py                    143     36    75%
+ragbook/core/__init__.py            0      0   100%
+ragbook/core/config.py             33      1    97%
+ragbook/core/errors.py              1      0   100%
+ragbook/graph.py                   78      1    99%
+ragbook/ingest/__init__.py         51      6    88%
+ragbook/ingest/default.py         234     30    87%
+ragbook/ingest/docling.py          24     18    25%
+ragbook/ingest/ocr.py             111     23    79%
+ragbook/llm/__init__.py             0      0   100%
+ragbook/llm/ollama.py              50     20    60%
+ragbook/llm/verify.py              88      4    95%
+ragbook/pipeline.py                72      6    92%
+ragbook/retrieval/__init__.py       0      0   100%
+ragbook/retrieval/encoders.py     111     22    80%
+ragbook/retrieval/search.py        56      1    98%
+ragbook/store/__init__.py          89     23    74%
+---------------------------------------------------
+TOTAL                            1348    207    85%

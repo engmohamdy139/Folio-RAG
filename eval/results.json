@@ -1,0 +1,1717 @@
+{
+  "paper_sha256": "82f9f2e2da39af7c0e296d9a5f514eed11ba108d9a028aac5cc9299617d135a5",
+  "retrieval_candidates": 8,
+  "context_sections": 3,
+  "ollama_version": "0.1.48",
+  "ollama_model": "qwen2.5:1.5b",
+  "count": 20,
+  "summary": {
+    "rrf": {
+      "hit_at_1": 16,
+      "hit_at_3": 20,
+      "rubric_correct": 15,
+      "answered": 20,
+      "median_query_ms": 7364,
+      "median_rerank_ms": 0
+    },
+    "reranked": {
+      "hit_at_1": 18,
+      "hit_at_3": 20,
+      "rubric_correct": 14,
+      "answered": 20,
+      "median_query_ms": 7431,
+      "median_rerank_ms": 688
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What are the two main phases in the proposed image classification workflow?",
+      "gold": "Pre-processing and QCNN-based classification.",
+      "rrf": {
+        "status": "answered",
+        "answer": "The two primary phases of the proposed image classification model are the pre-processing phase and the classification based on the QCNN phase.",
+        "citations": [
+          {
+            "chunk_id": "51995b81-cf51-5bdc-af11-f19ff3f14cc1",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model"
+            ],
+            "pages": [
+              3
+            ],
+            "parent_id": null,
+            "quote_page": 3,
+            "quote": "The two primary phases of the proposed image classification model are the pre-processing phase and the classification based on the QCNN phase."
+          }
+        ],
+        "rerank_ms": 0.0005759999908150348,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 9709
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase.",
+        "citations": [
+          {
+            "chunk_id": "62c41aca-9e26-574a-813b-648d8b07081f",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "1. Introduction"
+            ],
+            "pages": [
+              1,
+              2
+            ],
+            "parent_id": null,
+            "quote_page": 2,
+            "quote": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase."
+          }
+        ],
+        "rerank_ms": 824.4745310000212,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 3739
+      }
+    },
+    {
+      "id": "q02",
+      "question": "To what width and height are the input images resized?",
+      "gold": "28 × 28 pixels.",
+      "reranked": {
+        "status": "answered",
+        "answer": "The original images in this study are downsized to 28x28, and after that, data normalization is applied to all of the images in the dataset.",
+        "citations": [
+          {
+            "chunk_id": "48e8900c-e70e-5a0f-ae71-656321dc1d77",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.1. Pre‐processing phase"
+            ],
+            "pages": [
+              3,
+              4
+            ],
+            "parent_id": "51995b81-cf51-5bdc-af11-f19ff3f14cc1",
+            "quote_page": 4,
+            "quote": "The original images in this study are downsized to 28x28, and after that, data normalization is applied to all of the images in the dataset."
+          }
+        ],
+        "rerank_ms": 550.465939999981,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "5. Conclusion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 6567
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "The original images in this study are downsized to 28x28, and after that, data normalization is applied to all of the images in the dataset.",
+        "citations": [
+          {
+            "chunk_id": "48e8900c-e70e-5a0f-ae71-656321dc1d77",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.1. Pre‐processing phase"
+            ],
+            "pages": [
+              3,
+              4
+            ],
+            "parent_id": "51995b81-cf51-5bdc-af11-f19ff3f14cc1",
+            "quote_page": 4,
+            "quote": "The original images in this study are downsized to 28x28, and after that, data normalization is applied to all of the images in the dataset."
+          }
+        ],
+        "rerank_ms": 0.000478999936603941,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 3136
+      }
+    },
+    {
+      "id": "q03",
+      "question": "What value range does pre-processing aim to put pixel features into?",
+      "gold": "Between 0 and 1.",
+      "rrf": {
+        "status": "answered",
+        "answer": "Preparing and transforming the raw dataset into a more acceptable format for subsequent analysis and modeling is the primary goal of the pre-processing phase.",
+        "citations": [
+          {
+            "chunk_id": "48e8900c-e70e-5a0f-ae71-656321dc1d77",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.1. Pre‐processing phase"
+            ],
+            "pages": [
+              3,
+              4
+            ],
+            "parent_id": "51995b81-cf51-5bdc-af11-f19ff3f14cc1",
+            "quote_page": 4,
+            "quote": "Preparing and transforming the raw dataset into a more acceptable format for subsequent analysis and modeling is the primary goal of the pre-processing phase."
+          }
+        ],
+        "rerank_ms": 0.00040600002648716327,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 6043
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "Preparing and transforming the raw dataset into a more acceptable format for subsequent analysis and modeling is the primary goal of the pre-processing phase.",
+        "citations": [
+          {
+            "chunk_id": "48e8900c-e70e-5a0f-ae71-656321dc1d77",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.1. Pre‐processing phase"
+            ],
+            "pages": [
+              3,
+              4
+            ],
+            "parent_id": "51995b81-cf51-5bdc-af11-f19ff3f14cc1",
+            "quote_page": 4,
+            "quote": "Preparing and transforming the raw dataset into a more acceptable format for subsequent analysis and modeling is the primary goal of the pre-processing phase."
+          }
+        ],
+        "rerank_ms": 799.3986849999146,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 1664
+      }
+    },
+    {
+      "id": "q04",
+      "question": "What two components make up the classification architecture after pre-processing?",
+      "gold": "Quantum and classical components.",
+      "reranked": {
+        "status": "answered",
+        "answer": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase.",
+        "citations": [
+          {
+            "chunk_id": "62c41aca-9e26-574a-813b-648d8b07081f",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "1. Introduction"
+            ],
+            "pages": [
+              1,
+              2
+            ],
+            "parent_id": null,
+            "quote_page": 2,
+            "quote": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase."
+          }
+        ],
+        "rerank_ms": 945.1691330000358,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 9508
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase.",
+        "citations": [
+          {
+            "chunk_id": "62c41aca-9e26-574a-813b-648d8b07081f",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "1. Introduction"
+            ],
+            "pages": [
+              1,
+              2
+            ],
+            "parent_id": null,
+            "quote_page": 2,
+            "quote": "The proposed model comprises two principal phases: pre-processing and the classification-based quantum convolutional neural network phase."
+          }
+        ],
+        "rerank_ms": 0.000626000087322609,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "1. Introduction"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 7645
+      }
+    },
+    {
+      "id": "q05",
+      "question": "What are the three stages in the quantum part?",
+      "gold": "Quantum encoding, convolution, and measurement.",
+      "rrf": {
+        "status": "answered",
+        "answer": "An essential step in quantum encoding is to embed the input data into a quantum state, enabling the model to use quantum computing.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "An essential step in quantum encoding is to embed the input data into a quantum state, enabling the model to use quantum computing."
+          }
+        ],
+        "rerank_ms": 0.0006149999762783409,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "Multiclass Image Classification Based on Quantum‐Inspired Convolutional Neural Network",
+            "Abstract"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 8266
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The input data is first embedded into a quantum state during the quantum encoding stage.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 4,
+            "quote": "The input data is first embedded into a quantum state during the quantum encoding stage."
+          }
+        ],
+        "rerank_ms": 594.2461500000036,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 7303
+      }
+    },
+    {
+      "id": "q06",
+      "question": "How many qubits did the authors use for encoding?",
+      "gold": "Nine qubits.",
+      "reranked": {
+        "status": "answered",
+        "answer": "Nine qubits total are used in this study. The following equation is commonly used to represent a quantum state.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 4,
+            "quote": "Nine qubits total are used in this study. The following equation is commonly used to represent a quantum state."
+          }
+        ],
+        "rerank_ms": 591.0943530000168,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 7574
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "Nine qubits total are used in this study. The following equation is commonly used to represent a quantum state.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 4,
+            "quote": "Nine qubits total are used in this study. The following equation is commonly used to represent a quantum state."
+          }
+        ],
+        "rerank_ms": 0.0005900000132896821,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 8427
+      }
+    },
+    {
+      "id": "q07",
+      "question": "What is the chosen method for embedding classical data into gate rotation angles called?",
+      "gold": "AngleEmbedding.",
+      "rrf": {
+        "status": "answered",
+        "answer": "The embedding approach used in this paper is called AngleEmbedding. AngleEmbedding modifies the behavior of quantum gates based on the input data values by encoding classical information into the rotation angles of the gates.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The embedding approach used in this paper is called AngleEmbedding. AngleEmbedding modifies the behavior of quantum gates based on the input data values by encoding classical information into the rotation angles of the gates."
+          }
+        ],
+        "rerank_ms": 0.0006779999921491253,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 13835
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The embedding approach used in this paper is called AngleEmbedding. AngleEmbedding modifies the behavior of quantum gates based on the input data values by encoding classical information into the rotation angles of the gates.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The embedding approach used in this paper is called AngleEmbedding. AngleEmbedding modifies the behavior of quantum gates based on the input data values by encoding classical information into the rotation angles of the gates."
+          }
+        ],
+        "rerank_ms": 586.7793800000527,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 9719
+      }
+    },
+    {
+      "id": "q08",
+      "question": "Which operator measures each qubit on the computational basis?",
+      "gold": "Pauli-Z.",
+      "reranked": {
+        "status": "answered",
+        "answer": "The Pauli-Z operator is then used for each qubit to measure it on a computational basis.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The Pauli-Z operator is then used for each qubit to measure it on a computational basis."
+          }
+        ],
+        "rerank_ms": 570.0778980000223,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 8376
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "The Pauli-Z operator is then used for each qubit to measure it on a computational basis.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The Pauli-Z operator is then used for each qubit to measure it on a computational basis."
+          }
+        ],
+        "rerank_ms": 0.000467000063508749,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 964
+      }
+    },
+    {
+      "id": "q09",
+      "question": "What output of quantum measurement is fed as features into traditional CNN layers?",
+      "gold": "Expectation values.",
+      "rrf": {
+        "status": "answered",
+        "answer": "The expectation values are employed as features and fed into the traditional CNN layers in the classical part.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The expectation values are employed as features and fed into the traditional CNN layers in the classical part."
+          }
+        ],
+        "rerank_ms": 0.0003249999735999154,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "5. Conclusion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 5833
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The expectation values are employed as features and fed into the traditional CNN layers in the classical part.",
+        "citations": [
+          {
+            "chunk_id": "8bc42386-651d-578c-bb03-c7e939523c65",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.1. Quantum part"
+            ],
+            "pages": [
+              4,
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The expectation values are employed as features and fed into the traditional CNN layers in the classical part."
+          }
+        ],
+        "rerank_ms": 394.93690100005097,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 2329
+      }
+    },
+    {
+      "id": "q10",
+      "question": "Which operation comes before convolution in the classical blocks?",
+      "gold": "Max-pooling.",
+      "reranked": {
+        "status": "answered",
+        "answer": "On the other hand, fully connected blocks act as the model's final steps, merging the information that the convolutional blocks have learned and deciding how to interpret the data.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "On the other hand, fully connected blocks act as the model's final steps, merging the information that the convolutional blocks have learned and deciding how to interpret the data."
+          }
+        ],
+        "rerank_ms": 1012.2850469999776,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 7559
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "On the other hand, fully connected blocks act as the model's final steps, merging the information that the convolutional blocks have learned and deciding how to interpret the data.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "On the other hand, fully connected blocks act as the model's final steps, merging the information that the convolutional blocks have learned and deciding how to interpret the data."
+          }
+        ],
+        "rerank_ms": 0.00039200006085593486,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 7084
+      }
+    },
+    {
+      "id": "q11",
+      "question": "What do the classical convolutional blocks use to reduce overfitting?",
+      "gold": "Dropout layers.",
+      "rrf": {
+        "status": "answered",
+        "answer": "Max-pooling layers are put first, then convolutional layers, to create convolutional blocks. To lessen overfitting, they also have dropout layers.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "Max-pooling layers are put first, then convolutional layers, to create convolutional blocks. To lessen overfitting, they also have dropout layers."
+          }
+        ],
+        "rerank_ms": 0.0004869999656875734,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 6915
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "Max-pooling layers are put first, then convolutional layers, to create convolutional blocks. To lessen overfitting, they also have dropout layers.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "Max-pooling layers are put first, then convolutional layers, to create convolutional blocks. To lessen overfitting, they also have dropout layers."
+          }
+        ],
+        "rerank_ms": 948.6310600000252,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 4588
+      }
+    },
+    {
+      "id": "q12",
+      "question": "What is the activation function in the final dense layer that gives class probabilities?",
+      "gold": "SoftMax.",
+      "reranked": {
+        "status": "answered",
+        "answer": "The final dense layer, which has a SoftMax activation function, comes after the fully connected layers and generates the class probabilities for each potential class.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The final dense layer, which has a SoftMax activation function, comes after the fully connected layers and generates the class probabilities for each potential class."
+          }
+        ],
+        "rerank_ms": 750.8797490000916,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "1. Introduction"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 6930
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "The final dense layer, which has a SoftMax activation function, comes after the fully connected layers and generates the class probabilities for each potential class.",
+        "citations": [
+          {
+            "chunk_id": "62002dc0-84f8-5bbf-8da1-03fd437ad570",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "3. The Proposed image classification based on QCNN model",
+              "3.2. Classification based on QCNN phase",
+              "3.2.2. Classical part"
+            ],
+            "pages": [
+              5
+            ],
+            "parent_id": "7ddc585a-726a-535a-be24-25f63f597a45",
+            "quote_page": 5,
+            "quote": "The final dense layer, which has a SoftMax activation function, comes after the fully connected layers and generates the class probabilities for each potential class."
+          }
+        ],
+        "rerank_ms": 0.00038400003177230246,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.2. Classical part"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 5236
+      }
+    },
+    {
+      "id": "q13",
+      "question": "How many training and testing samples were used because of quantum hardware constraints?",
+      "gold": "200 training and 50 testing samples.",
+      "rrf": {
+        "status": "answered",
+        "answer": "It should be noted that the proposed model was evaluated on 200 training samples and 50 testing samples due to the existing constraints of quantum hardware.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "It should be noted that the proposed model was evaluated on 200 training samples and 50 testing samples due to the existing constraints of quantum hardware."
+          }
+        ],
+        "rerank_ms": 0.003392000053281663,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "2. Literature review"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 14713
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "It should be noted that the proposed model was evaluated on 200 training samples and 50 testing samples due to the existing constraints of quantum hardware.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "It should be noted that the proposed model was evaluated on 200 training samples and 50 testing samples due to the existing constraints of quantum hardware."
+          }
+        ],
+        "rerank_ms": 898.7369320000198,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 11516
+      }
+    },
+    {
+      "id": "q14",
+      "question": "What notebook platform and quantum library were used across the experiments?",
+      "gold": "CoLab and the Pennylane Quantum Library.",
+      "reranked": {
+        "status": "answered",
+        "answer": "These experiments used accuracy, sensitivity, precision, and f1-score as evaluation criteria. The CoLab notebook platform and the Pennylane Quantum Library were used for all experiments.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "These experiments used accuracy, sensitivity, precision, and f1-score as evaluation criteria. The CoLab notebook platform and the Pennylane Quantum Library were used for all experiments."
+          }
+        ],
+        "rerank_ms": 624.4346790000463,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 9596
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "These experiments used accuracy, sensitivity, precision, and f1-score as evaluation criteria. The CoLab notebook platform and the Pennylane Quantum Library were used for all experiments.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "These experiments used accuracy, sensitivity, precision, and f1-score as evaluation criteria. The CoLab notebook platform and the Pennylane Quantum Library were used for all experiments."
+          }
+        ],
+        "rerank_ms": 0.0006120000080045429,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 1075
+      }
+    },
+    {
+      "id": "q15",
+      "question": "Which quantum kernel dimensions were chosen for subsequent experiments after the size comparison?",
+      "gold": "20 × 20.",
+      "rrf": {
+        "status": "answered",
+        "answer": "As can be seen, the accuracy for the kernel with a size of 1x1 is 73.75%; for the kernel with a size of 5x5 it is 77.50%; for the kernel with a size of 10x10 it is 97.95%; and finally, for the kernel with a size of 20x20, it is 98.65%.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "As can be seen, the accuracy for the kernel with a size of 1x1 is 73.75%; for the kernel with a size of 5x5 it is 77.50%; for the kernel with a size of 10x10 it is 97.95%; and finally, for the kernel with a size of 20x20, it is 98.65%."
+          }
+        ],
+        "rerank_ms": 0.0007720000212430023,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 7664
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The following experiments will continue to use this kernel size in the upcoming experiments.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 6,
+            "quote": "The following experiments will continue to use this kernel size in the upcoming experiments."
+          }
+        ],
+        "rerank_ms": 916.6305740000098,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 5559
+      }
+    },
+    {
+      "id": "q16",
+      "question": "In the Brain MRI comparison, what accuracies does the narrative report with and without the quantum convolution layer?",
+      "gold": "With: 98.65%; without: 92.68%.",
+      "reranked": {
+        "status": "answered",
+        "answer": "Using the quantum convolutional layer increased the proposed model's accuracy to 98.65%, while doing without it reduced it to 92.68%, as shown in Table 2.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 7,
+            "quote": "Using the quantum convolutional layer increased the proposed model's accuracy to 98.65%, while doing without it reduced it to 92.68%, as shown in Table 2."
+          }
+        ],
+        "rerank_ms": 1135.2972180000052,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "7. References"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 12100
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "Using the quantum convolutional layer increased the proposed model's accuracy to 98.65%, while doing without it reduced it to 92.68%, as shown in Table 2.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 7,
+            "quote": "Using the quantum convolutional layer increased the proposed model's accuracy to 98.65%, while doing without it reduced it to 92.68%, as shown in Table 2."
+          }
+        ],
+        "rerank_ms": 0.0007119999736460159,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 5043
+      }
+    },
+    {
+      "id": "q17",
+      "question": "Which retrained architecture beat earlier works on CIFAR-10 in the related work?",
+      "gold": "Inception-v3.",
+      "rrf": {
+        "status": "answered",
+        "answer": "Inception-v3 model performed significantly better than previous state-of-the-art works on the CIFAR- 10 dataset.",
+        "citations": [
+          {
+            "chunk_id": "f324ac80-5ce7-5a71-bad2-71efbb883d79",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "2. Literature review"
+            ],
+            "pages": [
+              2,
+              3
+            ],
+            "parent_id": null,
+            "quote_page": 3,
+            "quote": "Inception-v3 model performed significantly better than previous state-of-the-art works on the CIFAR- 10 dataset."
+          }
+        ],
+        "rerank_ms": 0.0005389999842009274,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "2. Literature review"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ],
+          [
+            "1. Introduction"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 13299
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "The proposed model was subsequently assessed and tested on seven benchmark datasets in the third experiment in Table 3, including the Brain MRI dataset and six other benchmark datasets: PneumoniaMNIST, BreastMNIST, OrganMNIST, FashionMNIST, CIFAR-10, and ChestMNIST.",
+        "citations": [
+          {
+            "chunk_id": "f7c7ba16-62f2-57b1-bfde-8930858173dc",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "4. Experimental results and discussion"
+            ],
+            "pages": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 7,
+            "quote": "The proposed model was subsequently assessed and tested on seven benchmark datasets in the third experiment in Table 3, including the Brain MRI dataset and six other benchmark datasets: PneumoniaMNIST, BreastMNIST, OrganMNIST, FashionMNIST, CIFAR-10, and ChestMNIST."
+          }
+        ],
+        "rerank_ms": 896.2621489999947,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "2. Literature review"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "4. Experimental results and discussion"
+          ]
+        ],
+        "rubric_correct": false,
+        "query_ms": 13905
+      }
+    },
+    {
+      "id": "q18",
+      "question": "What limits the input image size and number of layers when scaling the proposed QCNN?",
+      "gold": "Limited quantum hardware capacity.",
+      "reranked": {
+        "status": "answered",
+        "answer": "The main challenge in implementing the proposed QCNNs to large-scale image classification tasks is the restricted capacity of quantum hardware, which limits the size of input images and the number of layers employed in the network.",
+        "citations": [
+          {
+            "chunk_id": "9718fbe7-5c0c-58c7-979c-2017e26df3c1",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "5. Conclusion"
+            ],
+            "pages": [
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 9,
+            "quote": "The main challenge in implementing the proposed QCNNs to large-scale image classification tasks is the restricted capacity of quantum hardware, which limits the size of input images and the number of layers employed in the network."
+          }
+        ],
+        "rerank_ms": 572.0039899999847,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "5. Conclusion"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 16291
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "The main challenge in implementing the proposed QCNNs to large-scale image classification tasks is the restricted capacity of quantum hardware, which limits the size of input images and the number of layers employed in the network.",
+        "citations": [
+          {
+            "chunk_id": "9718fbe7-5c0c-58c7-979c-2017e26df3c1",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "5. Conclusion"
+            ],
+            "pages": [
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 9,
+            "quote": "The main challenge in implementing the proposed QCNNs to large-scale image classification tasks is the restricted capacity of quantum hardware, which limits the size of input images and the number of layers employed in the network."
+          }
+        ],
+        "rerank_ms": 0.0005580000106419902,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "1. Introduction"
+          ],
+          [
+            "5. Conclusion"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.1. Pre‐processing phase"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 12207
+      }
+    },
+    {
+      "id": "q19",
+      "question": "What did the authors suggest using in future implementations of the proposed QCNN?",
+      "gold": "Simple quantum circuits.",
+      "rrf": {
+        "status": "answered",
+        "answer": "As a result, in the future, the proposed QCNN may be implemented using simple quantum circuits.",
+        "citations": [
+          {
+            "chunk_id": "9718fbe7-5c0c-58c7-979c-2017e26df3c1",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "5. Conclusion"
+            ],
+            "pages": [
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 9,
+            "quote": "As a result, in the future, the proposed QCNN may be implemented using simple quantum circuits."
+          }
+        ],
+        "rerank_ms": 0.00034500010315241525,
+        "attempts": 1,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "2. Literature review"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "5. Conclusion"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 10385
+      },
+      "reranked": {
+        "status": "answered",
+        "answer": "As a result, in the future, the proposed QCNN may be implemented using simple quantum circuits.",
+        "citations": [
+          {
+            "chunk_id": "9718fbe7-5c0c-58c7-979c-2017e26df3c1",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "5. Conclusion"
+            ],
+            "pages": [
+              9
+            ],
+            "parent_id": null,
+            "quote_page": 9,
+            "quote": "As a result, in the future, the proposed QCNN may be implemented using simple quantum circuits."
+          }
+        ],
+        "rerank_ms": 609.9087119999922,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "5. Conclusion"
+          ],
+          [
+            "1. Introduction"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 6954
+      }
+    },
+    {
+      "id": "q20",
+      "question": "Which organisation's quantum research department sponsored the project?",
+      "gold": "Artivay.INC's Quantum R&D department.",
+      "reranked": {
+        "status": "answered",
+        "answer": "We extend our sincere gratitude to Artivay.INC's Quantum R&D department for their generous sponsorship and invaluable support.",
+        "citations": [
+          {
+            "chunk_id": "7e56b29e-8742-5658-a176-d1dccec01145",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "6. Acknowledgements"
+            ],
+            "pages": [
+              10
+            ],
+            "parent_id": null,
+            "quote_page": 10,
+            "quote": "We extend our sincere gratitude to Artivay.INC's Quantum R&D department for their generous sponsorship and invaluable support."
+          }
+        ],
+        "rerank_ms": 431.7226690000098,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "6. Acknowledgements"
+          ],
+          [
+            "Multiclass Image Classification Based on Quantum‐Inspired Convolutional Neural Network"
+          ],
+          [
+            "2. Literature review"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 6784
+      },
+      "rrf": {
+        "status": "answered",
+        "answer": "We extend our sincere gratitude to Artivay.INC's Quantum R&D department for their generous sponsorship and invaluable support.",
+        "citations": [
+          {
+            "chunk_id": "7e56b29e-8742-5658-a176-d1dccec01145",
+            "source": "cmis-2023-paper15.pdf",
+            "breadcrumb": [
+              "6. Acknowledgements"
+            ],
+            "pages": [
+              10
+            ],
+            "parent_id": null,
+            "quote_page": 10,
+            "quote": "We extend our sincere gratitude to Artivay.INC's Quantum R&D department for their generous sponsorship and invaluable support."
+          }
+        ],
+        "rerank_ms": 0.0004940000053466065,
+        "attempts": 1,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "top3": [
+          [
+            "6. Acknowledgements"
+          ],
+          [
+            "2. Literature review"
+          ],
+          [
+            "3. The Proposed image classification based on QCNN model",
+            "3.2. Classification based on QCNN phase",
+            "3.2.1. Quantum part"
+          ]
+        ],
+        "rubric_correct": true,
+        "query_ms": 3379
+      }
+    }
+  ],
+  "rubric_notes": {
+    "q01": "Accept the Introduction and expanded form of QCNN. Both explicitly provide both phases.",
+    "q15": "The quote must support the chosen kernel. Listing accuracy numbers or saying this kernel without naming a size is not enough."
+  }
+}
